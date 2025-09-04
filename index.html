@@ -7,23 +7,27 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+          rel="stylesheet">
 </head>
 <body>
+<div class="container">
     <header>
-        <h1>Marco Beduschi</h1>
-        <a target="_blank" href="https://github.com/marco-beduschi">Github</a>
-        <a target="_blank" href="https://www.linkedin.com/in/marcobeduschi/">LinkedIn</a>
-        <a target="_blank" href="https://codepen.io/marcobeduschi">Codepen</a>
+        <div>
+            <h1>Marco Beduschi</h1>
+            <a target="_blank" href="https://github.com/marco-beduschi">Github</a>
+            <a target="_blank" href="https://www.linkedin.com/in/marcobeduschi/">LinkedIn</a>
+            <a target="_blank" href="https://codepen.io/marcobeduschi">Codepen</a>
+        </div>
         <dl>
-            <dt>Nationalities</dt>
+            <dt><span class="sr-only">Nationalities</span></dt>
             <dd>Brazilian</dd>
             <dd>Italian</dd>
-            <dt>Residence</dt>
+            <dt><span class="sr-only">Residence</span></dt>
             <dd>Florianópolis, Brazil</dd>
-            <dt>Telephone</dt>
+            <dt><span class="sr-only">Telephone</span></dt>
             <dd>+55 47 991880-0611</dd>
-            <dt>Email</dt>
+            <dt><span class="sr-only">Email</span></dt>
             <dd>beduschimarco@gmail.com</dd>
         </dl>
     </header>
@@ -33,56 +37,79 @@
                 <h2>Skills</h2>
                 <p>Soft & Hard Skills</p>
             </hgroup>
-            <h3>Ruby on Rails</h3>
-            <p>I have a deep understanding and love for this framework. API, server-side rendered or intricate codebases, you name it, I’ve worked on. Still I consistently aim for simplicity in my solutions, and I am capable of achieving substantial progress independently.</p>
-            <h3>Fullstack</h3>
-            <p>I can move my way through the entire codebase at ease. My toolkit includes, but is not limited to, React, TypeScript, StimulusJS, TailwindCSS, styled-components, vanillaJS & CSS.</p>
-            <h3>Test-Driven Development</h3>
-            <p>Good code is testable code, and I can write unit, integration or e2e tests to cover it. Robust knowledge of RSpec, Capybara & Testing Library.</p>
-            <h3>PostgreSQL & SQL</h3>
-            <p>Solid SQL skills and effective use of Rails’ ActiveRecord for database interactions.</p>
-            <h3>Effective Communication and Team Collaboration.</h3>
-            <p>I understand that clear communication is crucial for teamwork and productivity. My English writing and speaking abilities are excelent, enabling me to contribute effectively in a remote team setting.</p>
+            <div>
+                <h3>Ruby on Rails</h3>
+                <p>I have a deep understanding and love for this framework. API, server-side rendered or intricate
+                    codebases, you name it, I’ve worked on. Still I consistently aim for simplicity in my solutions, and I
+                    am capable of achieving substantial progress independently.</p>
+                <h3>Fullstack</h3>
+                <p>I can move my way through the entire codebase at ease. My toolkit includes, but is not limited to, React,
+                    TypeScript, StimulusJS, TailwindCSS, styled-components, vanillaJS & CSS.</p>
+                <h3>Test-Driven Development</h3>
+                <p>Good code is testable code, and I can write unit, integration or e2e tests to cover it. Robust knowledge
+                    of RSpec, Capybara & Testing Library.</p>
+                <h3>PostgreSQL & SQL</h3>
+                <p>Solid SQL skills and effective use of Rails’ ActiveRecord for database interactions.</p>
+                <h3>Effective Communication and Team Collaboration.</h3>
+                <p>I understand that clear communication is crucial for teamwork and productivity. My English writing and
+                    speaking abilities are excelent, enabling me to contribute effectively in a remote team setting.</p>
+            </div>
         </section>
         <section>
             <h2>Professional Experience</h2>
-            <h3>Senior Fullstack Developer</h3>
-            <span>Nearcut — Set/24 ~ current</span>
-            <h3>Senior Fullstack Developer</h3>
-            <span>Nuuvem — Oct/22 ~ Set/24</span>
-            <p>In my role as a senior full-stack developer at Nuuvem, the largest digital games e-commerce platform in Latin America, I lead a team of three developers working on two content management system (CMS) applications. These systems serve as the backbone for managing the company's game catalog and sales. Our current focus involves developing a "green field" application using Ruby on Rails 7, with Tailwind CSS, Hotwire, and StimulusJS, and updating a "legacy" application in Rails 6, AngularJS and Bootstrap 3. This position not only allows me to significantly contribute to the technical architecture of the platform but also showcases my leadership skills as I guide our team through the complexities of developing a robust content management system.</p>
-            <h3>Fullstack Developer</h3>
-            <span>Thoughtworks — Mar/20 ~ Aug/22</span>
-            <p>In my nearly two years as a consultant full-stack developer at ThoughtWorks, I specialized in utilizing technologies such as Ruby on Rails, ReactJS, and NextJS. My work spanned diverse sectors, with a focus on clients in education and entertainment. ThoughtWorks' collaborative culture have been pivotal in shaping my skills and fostering a better understanding of the dynamic field of full-stack development.</p>
-            <h3>Backend Developer</h3>
-            <span>Qulture.Rocks — Nov/17 ~ Mar/20</span>
+            <div>
+                <h3>Senior Fullstack Developer</h3>
+                <span>Nearcut — Set/24 ~ current</span>
+                <h3>Senior Fullstack Developer</h3>
+                <span>Nuuvem — Oct/22 ~ Set/24</span>
+                <p>In my role as a senior full-stack developer at Nuuvem, the largest digital games e-commerce platform in
+                    Latin America, I lead a team of three developers working on two content management system (CMS)
+                    applications. These systems serve as the backbone for managing the company's game catalog and sales. Our
+                    current focus involves developing a "green field" application using Ruby on Rails 7, with Tailwind CSS,
+                    Hotwire, and StimulusJS, and updating a "legacy" application in Rails 6, AngularJS and Bootstrap 3. This
+                    position not only allows me to significantly contribute to the technical architecture of the platform
+                    but also showcases my leadership skills as I guide our team through the complexities of developing a
+                    robust content management system.</p>
+                <h3>Fullstack Developer</h3>
+                <span>Thoughtworks — Mar/20 ~ Aug/22</span>
+                <p>In my nearly two years as a consultant full-stack developer at ThoughtWorks, I specialized in utilizing
+                    technologies such as Ruby on Rails, ReactJS, and NextJS. My work spanned diverse sectors, with a focus
+                    on clients in education and entertainment. ThoughtWorks' collaborative culture have been pivotal in
+                    shaping my skills and fostering a better understanding of the dynamic field of full-stack
+                    development.</p>
+                <h3>Backend Developer</h3>
+                <span>Qulture.Rocks — Nov/17 ~ Mar/20</span>
+            </div>
         </section>
         <section>
             <h2>Education</h2>
-            <h3>Bootcamp Fullstack Developer</h3>
-            <p>Le Wagon, São Paulo 2017</p>
-        </section>
-        <section>
-            <h3>Relevant Coursework</h3>
-            <h4>Courses</h4>
-            <ul>
-                <li><a target="_blank" href="https://courses.sandimetz.com/courses/poodi">Sandy Metz's Practical
-                    Object-Oriented Design -
-                    Course 1</a></li>
-                <li><a target="_blank" href="https://css-for-js.dev/">Josh W Comeau's CSS for JavaScript Developers</a></li>
-                <li><a target="_blank" href="https://www.joyofreact.com/">Josh W Comeau's Joy of React</a></li>
-                <li><a target="_blank" href="https://pragmaticstudio.com/courses/hotwire-rails">Pragmatic Studio's Hotwire
-                    for Rails Developers</a></li>
-            </ul>
-            <h4>Books</h4>
-            <ul>
-                <li>Layered Design for Ruby on Rails Applications. DEMENTYEV, Vladimir.</li>
-                <li>Practical Object-Oriented Design in Ruby. METZ, Sandy.</li>
-                <li>Shape Up. SINGER, Ryan.</li>
-                <li>High Performance PostgreSQL for Rails. ATKINSON, Andrew.</li>
-                <li>Working Effectively with Legacy Code. FEATHERS, Michael.</li>
-            </ul>
+            <div>
+                <h3>Bootcamp Fullstack Developer</h3>
+                <p>Le Wagon, São Paulo 2017</p>
+                <h3>Relevant Coursework</h3>
+                <h4>Courses</h4>
+                <ul>
+                    <li><a target="_blank" href="https://courses.sandimetz.com/courses/poodi">Sandy Metz's Practical
+                        Object-Oriented Design -
+                        Course 1</a></li>
+                    <li><a target="_blank" href="https://css-for-js.dev/">Josh W Comeau's CSS for JavaScript Developers</a>
+                    </li>
+                    <li><a target="_blank" href="https://www.joyofreact.com/">Josh W Comeau's Joy of React</a></li>
+                    <li><a target="_blank" href="https://pragmaticstudio.com/courses/hotwire-rails">Pragmatic Studio's
+                        Hotwire
+                        for Rails Developers</a></li>
+                </ul>
+                <h4>Books</h4>
+                <ul>
+                    <li>Layered Design for Ruby on Rails Applications. DEMENTYEV, Vladimir.</li>
+                    <li>Practical Object-Oriented Design in Ruby. METZ, Sandy.</li>
+                    <li>Shape Up. SINGER, Ryan.</li>
+                    <li>High Performance PostgreSQL for Rails. ATKINSON, Andrew.</li>
+                    <li>Working Effectively with Legacy Code. FEATHERS, Michael.</li>
+                </ul>
+            </div>
         </section>
     </main>
+</div>
 </body>
 </html>

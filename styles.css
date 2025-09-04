@@ -46,12 +46,48 @@ h1, h2, h3, h4, h5, h6 {
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Source+Sans+Pro:wght@300;400;500&display=swap');
 
 :root {
-    --color-text: hsl(222deg 22% 5%);
-    --color-background: hsl(0deg 0% 100%);
+    --color-text: oklch(12.9% .042 264.695);
+    --color-background: oklch(98.4% .003 247.858);
 }
 
 body {
     color: var(--color-text);
     background: var(--color-background);
     font-family: 'Fira Sans', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    border-bottom: 6px solid oklch(96.8% .007 247.896);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+section {
+    display: grid;
+    grid-template-columns: 40% 60%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.sr-only {
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
 }
