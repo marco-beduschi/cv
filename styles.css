@@ -1,0 +1,57 @@
+/* --------------- */
+/* ---CSS RESET--- */
+/* --------------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+input, button, textarea, select {
+    font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+}
+
+p {
+    text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+}
+
+/* --------------- */
+/* -----MAIN------ */
+/* --------------- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Source+Sans+Pro:wght@300;400;500&display=swap');
+
+:root {
+    --color-text: hsl(222deg 22% 5%);
+    --color-background: hsl(0deg 0% 100%);
+}
+
+body {
+    color: var(--color-text);
+    background: var(--color-background);
+    font-family: 'Fira Sans', sans-serif;
+}
